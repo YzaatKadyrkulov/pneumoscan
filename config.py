@@ -16,7 +16,7 @@ APP_FULL_NAME = "ПневмоСкан — исследовательская с�
 APP_VERSION = "2.0.0"
 
 # --- Model ------------------------------------------------------------------
-MODEL_PATH = Path(os.getenv("PNEUMO_MODEL_PATH", BASE_DIR / "pneumonia_cnn_model.keras"))
+MODEL_PATH = Path(os.getenv("PNEUMO_MODEL_PATH", BASE_DIR / "models" / "pneumonia_cnn_model.keras"))
 MODEL_VERSION = "pneumonia_cnn_model.keras (CNN, Keras 3.13.2, сохранена 2026-09-08)"
 IMG_SIZE = (150, 150)            # (height, width) — from x_ray.ipynb, IMG_SIZE = (150, 150)
 CLASS_NAMES = ("NORMAL", "PNEUMONIA")  # alphabetical order of image_dataset_from_directory

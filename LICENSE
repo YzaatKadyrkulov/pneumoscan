@@ -1,0 +1,66 @@
+PneumoScan — licensing overview
+===============================
+
+This repository contains material under several licences. Each part is listed
+below with the licence that applies to it.
+
+1. Source code (all *.py files, Dockerfile, configuration files, tests, scripts)
+   ---------------------------------------------------------------------------
+   MIT License
+
+   Copyright (c) 2026 PneumoScan contributors
+   (Yzaat, Dair, Kalys, Ilimbek, Milana, Janara)
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. Trained model (models/pneumonia_cnn_model.keras) and documentation
+   (README.md, docs/, notebooks/)
+   ---------------------------------------------------------------------------
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+
+   The model was trained on the Kermany et al. (2018) dataset, which is itself
+   published under CC BY 4.0. When reusing the model, credit both this project
+   and the dataset authors:
+     Kermany D., Zhang K., Goldbaum M. Labeled Optical Coherence Tomography (OCT)
+     and Chest X-Ray Images for Classification. Mendeley Data, v2, 2018.
+     doi:10.17632/rscbjbr9sj.2
+
+3. Demonstration images (samples/)
+   ---------------------------------------------------------------------------
+   Third-party, de-identified, openly licensed images. They are NOT covered by
+   the MIT licence above. Per-file licence and attribution are recorded in
+   samples/dataset_metadata.csv.
+   - Kermany et al. (2018), Guangzhou Women and Children's Medical Center:
+     CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+     Changes: files renamed, non-image metadata segments removed.
+   - NIH ChestX-ray14 (Wang et al., CVPR 2017), NIH Clinical Center:
+     public domain / CC0 1.0 — no restrictions on use.
+     Changes: files renamed, converted from PNG to grayscale JPEG.
+
+4. Fonts (assets/fonts/)
+   ---------------------------------------------------------------------------
+   DejaVu Sans — DejaVu Fonts License (Bitstream Vera derivative)
+   https://dejavu-fonts.github.io/License.html
+
+MEDICAL DISCLAIMER
+------------------
+PneumoScan is an educational and research project. It is not a medical device,
+has not been clinically validated or approved by any regulator, and must not be
+used to diagnose, treat or make decisions about any patient.

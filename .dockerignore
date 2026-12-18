@@ -16,5 +16,5 @@ __pycache__/
 .git/
 tests/
 docs/screenshots/
-x_ray.ipynb
+notebooks/
 *.zip

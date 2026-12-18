@@ -22,7 +22,7 @@ BASE = Path(__file__).resolve().parents[1]
 IGNORE = [
     "data/**", "*.db", "*.db-wal", "*.db-shm", ".env", ".streamlit/secrets.toml",
     ".venv/**", "venv/**", "**/__pycache__/**", "*.pyc", ".pytest_cache/**", ".ipynb_checkpoints/**",
-    ".idea/**", ".vscode/**", ".git/**", "tests/**", "*.zip",
+    ".idea/**", ".vscode/**", ".git/**", "tests/**", "notebooks/**", "*.zip",
     "README.md",  # replaced by the Space card below (same text + Space settings)
 ]
 

@@ -1,0 +1,80 @@
+# ---------------------------------------------------------------------------
+# Private runtime data: database, PDF reports, image previews — never commit
+# ---------------------------------------------------------------------------
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Uploaded or exported images outside the curated, openly licensed samples/
+uploads/
+exports/
+
+# Source datasets (large; downloaded separately — see README)
+chest_xray/
+datasets/
+*.zip
+*.tar.gz
+*.dcm
+
+# Unused legacy example images (unknown provenance; kept out of the repository)
+assets/legacy_samples/
+
+# Legacy local copy of the project from before the repository was flattened
+pneumonia-detection-on-x-rays-main/
+
+# Training checkpoints (the released model lives in models/)
+best_pneumonia_model.keras
+*.h5
+checkpoints/
+
+# ---------------------------------------------------------------------------
+# Secrets / local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+kaggle.json
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp

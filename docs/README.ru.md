@@ -61,15 +61,15 @@
 
 | Главная | Проверить модель |
 |---|---|
-| ![Главная](docs/screenshots/home.png) | ![Анализ](docs/screenshots/analysis_uploaded.png) |
+| ![Главная](screenshots/home.png) | ![Анализ](screenshots/analysis_uploaded.png) |
 
 | Результат и Grad-CAM | Примеры рентгеновских снимков |
 |---|---|
-| ![Результат](docs/screenshots/analysis_result.png) | ![Галерея](docs/screenshots/samples.png) |
+| ![Результат](screenshots/analysis_result.png) | ![Галерея](screenshots/samples.png) |
 
 | История исследований | О модели |
 |---|---|
-| ![История](docs/screenshots/history.png) | ![О модели](docs/screenshots/model.png) |
+| ![История](screenshots/history.png) | ![О модели](screenshots/model.png) |
 
 ## 4. Структура проекта
 
@@ -77,8 +77,8 @@
 pneumonia-detection-on-x-rays-main/
 ├── app.py                        # точка входа: streamlit run app.py
 ├── config.py                     # пути и параметры (переопределяются переменными окружения)
-├── pneumonia_cnn_model.keras     # обученная модель (без изменений)
-├── x_ray.ipynb                   # ноутбук обучения (без изменений)
+├── models/pneumonia_cnn_model.keras  # обученная модель (без изменений)
+├── notebooks/x_ray.ipynb         # ноутбук обучения (без изменений)
 ├── requirements.txt / requirements-dev.txt / runtime.txt
 ├── .streamlit/config.toml        # тема и безопасные настройки сервера
 ├── .env.example                  # пример переменных окружения
@@ -100,7 +100,7 @@ pneumonia-detection-on-x-rays-main/
 │   ├── validate_dataset.py       # проверка набора
 │   └── audit_split_leakage.py    # аудит утечки между train/val/test
 ├── samples/                      # NORMAL/ (500), PNEUMONIA/ (500), dataset_metadata.csv
-├── assets/                       # логотип, шрифты DejaVu, legacy_samples/ (6 исходных примеров)
+├── assets/                       # логотип, шрифты DejaVu
 ├── docs/                         # screenshots/, split_leakage_audit.md
 ├── tests/                        # pytest
 └── data/                         # создаётся автоматически: БД, отчёты, превью (не в Git)
