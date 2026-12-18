@@ -1,0 +1,43 @@
+# Streamlit configuration — no secrets here (secrets go to .streamlit/secrets.toml, which is git-ignored).
+
+[server]
+# Uploads above this limit are rejected by Streamlit itself; the application
+# applies its own, stricter limit (PNEUMO_MAX_UPLOAD_MB, default 15 MB) with a Russian message.
+maxUploadSize = 50
+enableXsrfProtection = true
+enableCORS = true
+# Never serve files from a static folder: uploaded images, reports and the
+# database stay private in data/.
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[runner]
+magicEnabled = false
+
+[theme]
+base = "light"
+primaryColor = "#3478B8"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#1E293B"
+linkColor = "#3478B8"
+borderColor = "#DCE3EC"
+showWidgetBorder = true
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+font = "'Segoe UI', 'Inter', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFont = "'Segoe UI', 'Inter', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif"
+baseFontSize = 15
+
+[theme.sidebar]
+backgroundColor = "#173B63"
+secondaryBackgroundColor = "#1F4B7A"
+textColor = "#E6EDF5"
+borderColor = "#2A5786"
+primaryColor = "#7FB3E6"

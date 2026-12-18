@@ -1,0 +1,20 @@
+# Never ship private runtime data, secrets or local environments in the image.
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.git/
+tests/
+docs/screenshots/
+x_ray.ipynb
+*.zip

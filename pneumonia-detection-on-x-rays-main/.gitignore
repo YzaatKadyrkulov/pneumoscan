@@ -1,0 +1,42 @@
+# Private runtime data: database, PDF reports, image previews — never commit
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Source datasets (large; downloaded separately)
+chest_xray/
+datasets/
+*.zip
+
+# Secrets / local configuration
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp

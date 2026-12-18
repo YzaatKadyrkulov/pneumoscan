@@ -1,0 +1,9 @@
+# Runtime dependencies of ПневмоСкан.
+# The model file was saved with Keras 3.13.2; tested locally with TensorFlow 2.22 / Keras 3.16.
+streamlit>=1.50,<2
+tensorflow==2.20.0
+numpy
+pillow>=10.0
+pandas
+altair
+reportlab>=4.2
